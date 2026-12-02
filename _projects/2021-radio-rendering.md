@@ -12,11 +12,11 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
 
-For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
+For Statics, we were asked to create a truss bridge that is meant to hold a 30KN distributed load, to replicate that of a pedestrian bridge. We were given design parameters connected to the width, height, and length of the bridge. Our goal is to design a bridge that supports the pedestrians, with a FOS=2, while also taking the self-weight of the bridge into consideration. In order to make sure the bridge is safe, we will check FOS, maximum deflection, and buckling for the compressed members. 
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+First. I designed the bridge. The given parameters were 12m long, and 2-3 m tall. When designing my truss, I decided to use triangles because the are known to be the srtongest shape for bridges. See design below:
 
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Shaded rendering of earlier version]({{ "/assets/images/IMG_1089.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
