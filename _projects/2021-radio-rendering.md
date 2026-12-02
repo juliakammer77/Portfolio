@@ -9,9 +9,9 @@ image: /assets/images/IMG_1089.jpeg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 
-For Statics, we were asked to create a truss bridge that is meant to hold a 30KN distributed load, to replicate that of a pedestrian bridge. We were given design parameters connected to the width, height, and length of the bridge. Our goal is to design a bridge that supports the pedestrians, with a FOS=2, while also taking the self-weight of the bridge into consideration. In order to make sure the bridge is safe, we will check FOS, maximum deflection, and buckling for the compressed members. 
+For Statics, we were asked to create a truss bridge that is meant to hold a 30KN distributed load, to replicate that of a pedestrian bridge. We were given design parameters connected to the width, height, and length of the bridge. Our goal is to design a bridge that supports pedestrians, with a FOS=2, while also taking the self-weight of the bridge into consideration. In order to make sure the bridge is safe, we will check FOS, maximum deflection, and buckling for the compressed members. 
 
-First. I designed the bridge. The given parameters were 12m long, and 2-3 m tall. When designing my truss, I decided to use triangles because the are known to be the srtongest shape for bridges. See design below:
+First. I designed the bridge. The given parameters were 12m long, and 2-3 m tall. When designing my truss, I decided to use triangles because they are known to be the srtongest shape for bridges. See design below:
 
 <div style="text-align: center;">
   <img src="/assets/images/IMG_1089.jpeg"
@@ -48,6 +48,14 @@ Fourth. We now have N. Now we have to find n, the member force due to unit loadi
 </div>
 
 Fifth. Now I organized our calculated values into a spreadsheet. Within the spreadsheet, I have functions to calculate the deflection based on the values of N, n, l, A, and E. [View Bridge Design Spreadsheet](https://docs.google.com/spreadsheets/d/1zH5QRoXqnLdZsCsNXYKNfW9ff8MQLMudTIJQsVu2UPc/edit?usp=sharing)
+
+I decided to use steel as my material for this bridge because steel has great strength considering its low weight. E= 200 GPA and yield strength = 250 MPa. Now we know L, n, N, and E. We need to find A. In order to find A we need to consider all the factors of failure. 
+
+Factor 1: Deflection. The total deflection must be less than 25mm
+
+Factor 2: Factor of Safety. Each beam has a factor of safety of 2, and with a yield strength of 250 MPa, the stress in each beam must not exceed 125 MPa. 
+
+Factor 3: Buckling. Every beam must resist buckling. 
 
 
 
