@@ -13,7 +13,7 @@ For Statics, we were asked to create a truss bridge that is meant to hold a 30KN
 
 First. I designed the bridge. The given parameters were 12m long, and 2-3 m tall. When designing my truss, I decided to use triangles because the are known to be the srtongest shape for bridges. See design below:
 
-![Shaded rendering of earlier version]({{ "/assets/images/IMG_1089.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
+/assets/images/IMG_1089.jpeg
 
 Second. We will start by finding the total deflection of the beam. The total deflection must be less than 25 mm. To determine total deflection, we will use the unit load method. The formula is below. N= member force due to actual loading, n= member force due to unit loading, L= member length, A= area, E = Young's modulus. 
 
