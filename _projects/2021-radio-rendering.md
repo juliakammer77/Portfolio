@@ -36,7 +36,7 @@ Third. We will start by finding N, the member force due to actual loading. We fi
 Now that we have an updated FBD with the reaction forces we can do method of joints.
 
 <div style="text-align: center;">
-  <img src="/assets/images/IMG_1093"
+  <img src="/assets/images/IMG_1093.jpeg"
        style="width: 100%; height: auto; object-fit: contain;">
 </div>
 
