@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
+title: Bridge Truss Design
+description: Advanced Statics Problem
 technologies:
   - Autodesk Fusion
 featured: false   # change to true to always show this project on your home page
