@@ -47,7 +47,7 @@ Fourth. We now have N. Now we have to find n, the member force due to unit loadi
        style="width: 100%; height: auto; object-fit: contain;">
 </div>
 
-Fifth. Now I organized our calculated values into a spreadsheet. Within the spreadsheet, I have functions to calculate the deflection based on the values of N, n, l, A, and E. [View Bridge Design Spreadsheet]([PASTE_YOUR_LINK_HERE](https://docs.google.com/spreadsheets/d/1zH5QRoXqnLdZsCsNXYKNfW9ff8MQLMudTIJQsVu2UPc/edit?usp=sharing))
+Fifth. Now I organized our calculated values into a spreadsheet. Within the spreadsheet, I have functions to calculate the deflection based on the values of N, n, l, A, and E. [View Bridge Design Spreadsheet]([https://docs.google.com/spreadsheets/d/1zH5QRoXqnLdZsCsNXYKNfW9ff8MQLMudTIJQsVu2UPc/edit?usp=sharing])
 
 
 
