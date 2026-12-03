@@ -62,9 +62,9 @@ The equations we will use to satisfy these factors are:
 <div style="display: flex; justify-content: center; gap: 10px;">
   <img src="/Portfolio/assets/images/IMG_3337.png"
        style="width: 32%; height: auto; object-fit: contain;">
-  <img src="/Portfolio/assets/images/IMG_4709.jpeg"
+  <img src="/Portfolio/assets/images/IMG_4709.png"
        style="width: 32%; height: auto; object-fit: contain;">
-  <img src="/Portfolio/assets/images/IMG_1086.jpeg"
+  <img src="/Portfolio/assets/images/IMG_1086.png"
        style="width: 32%; height: auto; object-fit: contain;">
 </div>
 
@@ -75,8 +75,18 @@ For buckling, I only considered members in compression, because buckling doesn't
 Here is what the spreadsheet looks like:
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1089.jpeg"
+  <img src="/Portfolio/assets/images/IMG_6609.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div>
 
+
+<div style="display: flex; align-items: center; gap: 20px;">
+  <img src="/Portfolio/assets/images/IMG_3337.png"
+       style="width: 40%; height: auto; object-fit: contain;">
+  <div style="flex: 1; text-align: left;">
+   To find the area, I changed the dimensions of the I-beam until all conditions were met, and then I tried to make A as small as possible while still upholding the conditions. The bridge is more efficient if it weighs less, because a bridge that weighs less has a smaller self-weight force.  
+
+The final cross-sectional area is 492 mm^2. The I-beam is structured as shown to the left. 
+  </div>
+</div>
 
