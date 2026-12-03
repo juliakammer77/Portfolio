@@ -11,7 +11,7 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 
 For this project, I was tasked with creating an air-conditioning system for a car that uses R-1234yf refrigerant instead of R-134a refrigerant. A complete R-134a baseline cycle is specified. 
 
-The baseline R-134a refrigerant with know states is filled in below:
+The baseline R-134a refrigerant with known states is filled in below:
 
 <div style="text-align: center;">
   <img src="/Portfolio/assets/images/IMG_1108.jpeg"
