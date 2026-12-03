@@ -5,7 +5,7 @@ description: ENDRD 2210 Final Project
 technologies:
 
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/IMG_0327.png
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
@@ -78,4 +78,7 @@ In conclusion, here is the final state table for R-1234yf:
 </div>  
 
 And finally, the R-1234yf cycle diagram:
-
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/therm port.png"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
