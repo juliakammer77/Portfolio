@@ -37,7 +37,7 @@ Then, we determined the 4 thermodynamic states. To do this, we found the enthalp
 
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1106.jpeg"
+  <img src="/Portfolio/assets/images/11.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div> 
 
@@ -45,7 +45,7 @@ Then, we determined the 4 thermodynamic states. To do this, we found the enthalp
 Then, we calculated the R-134yf system performance. To do this, we must find the refrigeration effect, required refrigerant mass flow rate, Compressor power, Cooling COP, Condenser heat-rejection rate, and compressor inlet volumetric flow rate. 
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1107.jpeg"
+  <img src="/Portfolio/assets/images/IMG_3392.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div> 
 
@@ -53,7 +53,7 @@ Then, we calculated the R-134yf system performance. To do this, we must find the
 Finally, we will compare the R-1234yf results with the R-134a baseline. First, let's take a look at the difference in performance quantities. 
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1112.jpeg"
+  <img src="/Portfolio/assets/images/IMG_5139.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div> 
 
@@ -61,19 +61,19 @@ Finally, we will compare the R-1234yf results with the R-134a baseline. First, l
 We will now compare these same values in terms of percentage increase/decrease.
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1109.jpeg"
+  <img src="/Portfolio/assets/images/therm port.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div> 
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1111.jpeg"
+  <img src="/Portfolio/assets/images/d2.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div> 
 
 In conclusion, here is the final state table for R-1234yf:
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_2418.png"
+  <img src="/Portfolio/assets/images/tab.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div>  
 
