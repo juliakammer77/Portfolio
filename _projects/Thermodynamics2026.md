@@ -50,7 +50,7 @@ Then, we calculated the R-134yf system performance. To do this, we must find the
 </div> 
 
 
-Finally, we will compare the R-1234yf results with the R-134a baseline. First, let's take a look at the difference in values of quantity. 
+Finally, we will compare the R-1234yf results with the R-134a baseline. First, let's take a look at the difference in performance quantities. 
 
 <div style="text-align: center;">
   <img src="/Portfolio/assets/images/IMG_1112.jpeg"
