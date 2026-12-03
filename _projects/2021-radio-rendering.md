@@ -18,11 +18,12 @@ First. I designed the bridge. The given parameters were 12m long and 2-3 m tall.
        style="width: 100%; height: auto; object-fit: contain;">
 </div>
 
-Second. We will start by finding the total deflection of the beam. The total deflection must be less than 25 mm. To determine total deflection, we will use the unit load method. The formula is below. N= member force due to actual loading, n= member force due to unit loading, L= member length, A= area, E = Young's modulus. 
-
-<div style="text-align: left;">
+<div style="display: flex; align-items: center; gap: 20px;">
   <img src="/Portfolio/assets/images/IMG_3337.png"
-       style="width: 30%; height: auto; object-fit: contain;">
+       style="width: 40%; height: auto; object-fit: contain;">
+  <div style="flex: 1; text-align: left;">
+   Second. We will start by finding the total deflection of the beam. The total deflection must be less than 25 mm. To determine total deflection, we will use the unit load method. The formula is below. N= member force due to actual loading, n= member force due to unit loading, L= member length, A= area, E = Young's modulus. 
+  </div>
 </div>
 
 Third. We will start by finding N, the member force due to actual loading. We find the reaction forces on the truss and the forces in each 2 force members in the design. We will use the method of joints to do so. Because the bridge design is symmetrical, we only need to solve for half the forces, and then we can reflect over the y-axis. Notice that the truss is supported by a pin and a roller. 
@@ -93,7 +94,7 @@ The final cross-sectional area is 492 mm^2. The I-beam is structured as shown to
 Now that we have determined the cross-sectional area of the I-beam. We need to take self-weight into account. In order to account for self-weight, we will start by finding the mass of each beam by multiplying the cross-sectional area by the length and then multiplying by the density. Then, to find the weight, we will multiply by g=9.81 m/s^2. After finding the weight of each beam, we must divide it by 2 and give half to each joint. This is because in a truss, forces only act at joints. Now that we have new forces acting on the joints, we will use the method of joints again to recalculate the member forces. 
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1089.jpeg"
+  <img src="/Portfolio/assets/images/IMG_1100.jpeg"
        style="width: 100%; height: auto; object-fit: contain;">
 </div>
 
