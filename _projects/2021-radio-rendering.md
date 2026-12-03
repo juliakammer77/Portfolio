@@ -68,6 +68,15 @@ The equations we will use to satisfy these factors are:
        style="width: 32%; height: auto; object-fit: contain;">
 </div>
 
+All of these factors rely on the cross-sectional area of the members. Deflection and FOS rely directly on area, and buckling relies on the moment of inertia, which is tied to area. Given that all 3 of these factors need to be satisfied, I programmed the Excel sheet with their individual equations and a final box (highlighted in pink), that lets you know if every member meets that condition. To change the cross-sectional area, we can change the dimensions of the I-beam. All the cells are connected, so after editing the I-beam dimensions, the area updates automatically. 
 
+For buckling, I only considered members in compression, because buckling doesn't happen in tension. 
+
+Here is what the spreadsheet looks like:
+
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1089.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div>
 
 
