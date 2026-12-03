@@ -57,7 +57,16 @@ Factor 2: Factor of Safety. Each beam has a factor of safety of 2, and with a yi
 
 Factor 3: Buckling. Every beam must resist buckling. 
 
-The equations we will use to satify these factors are: 
+The equations we will use to satisfy these factors are: 
+
+<div style="display: flex; justify-content: center; gap: 10px;">
+  <img src="/Portfolio/assets/images/IMG_3337.png"
+       style="width: 32%; height: auto; object-fit: contain;">
+  <img src="/Portfolio/assets/images/IMG_4709.jpeg"
+       style="width: 32%; height: auto; object-fit: contain;">
+  <img src="/Portfolio/assets/images/IMG_1086.jpeg"
+       style="width: 32%; height: auto; object-fit: contain;">
+</div>
 
 
 
