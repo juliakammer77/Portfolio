@@ -81,7 +81,7 @@ Here is what the spreadsheet looks like:
 
 
 <div style="display: flex; align-items: center; gap: 20px;">
-  <img src="/Portfolio/assets/images/IMG_3337.png"
+  <img src="/Portfolio/assets/images/quiz 4r.png"
        style="width: 40%; height: auto; object-fit: contain;">
   <div style="flex: 1; text-align: left;">
    To find the area, I changed the dimensions of the I-beam until all conditions were met, and then I tried to make A as small as possible while still upholding the conditions. The bridge is more efficient if it weighs less, because a bridge that weighs less has a smaller self-weight force.  
@@ -89,4 +89,12 @@ Here is what the spreadsheet looks like:
 The final cross-sectional area is 492 mm^2. The I-beam is structured as shown to the left. 
   </div>
 </div>
+
+Now that we have determined the cross-sectional area of the I-beam. We need to take self-weight into account. In order to account for self-weight, we will start by finding the mass of each beam by multiplying the cross-sectional area by the length and then multiplying by the density. Then, to find the weight, we will multiply by g=9.81 m/s^2. After finding the weight of each beam, we must divide it by 2 and give half to each joint. This is because in a truss, forces only act at joints. Now that we have new forces acting on the joints, we will use the method of joints again to recalculate the member forces. 
+
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1089.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div>
+
 
