@@ -9,7 +9,7 @@ image: /assets/images/IMG_0327.png
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
-For this project, I was tasked with creating an air-conditioning system for a car that uses R-134yf refrigerant instead of R-134a refrigerant. A complete R-134a baseline cycle is specified. 
+For this project, I was tasked with creating an air-conditioning system for a car that uses R-1234yf refrigerant instead of R-134a refrigerant. A complete R-134a baseline cycle is specified. 
 
 The baseline R-134a refrigerant with know states is filled in below:
 
