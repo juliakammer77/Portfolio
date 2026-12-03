@@ -101,6 +101,17 @@ Now that we have determined the cross-sectional area of the I-beam. We need to t
 
 After finding the member forces with self-weight, we will replace N(member forces) in our table with the new values and check that the conditions are still met. 
 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_9838.png"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div>
+
+
+
+The conditions are still met! That means that our bridge meets all the requirements.
+
+
+
 
 
 
