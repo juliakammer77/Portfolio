@@ -5,7 +5,8 @@ description: ENGRD 2020 Final Project
 technologies:
   - Excel
 featured: false   # change to true to always show this project on your home page
-image: /Portfolio/assets/images/IMG_1089.jpeg
+image: /assets/images/tbd
+imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
 For Statics, we were asked to create a truss bridge that is meant to hold a 30KN distributed load, to replicate that of a pedestrian bridge. We were given design parameters connected to the width, height, and length of the bridge. Our goal is to design a bridge that supports pedestrians, with a FOS=2, while also taking the self-weight of the bridge into consideration. In order to make sure the bridge is safe, we will check FOS, maximum deflection, and buckling for the compressed members. 
