@@ -21,10 +21,9 @@ The baseline R-134a refrigerant with know states is filled in below:
 For this project, we have the design requirements listed below:
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_1108.jpeg"
+  <img src="/Portfolio/assets/images/PNG image.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div> 
-FIX
 
 To begin, we determine the R-1234yf operating pressures. To find these values we used the R-1234yf saturated-temperature table.
 
@@ -73,7 +72,9 @@ We will now compare these same values in terms of percentage increase/decrease.
 
 In conclusion, here is the final state table for R-1234yf:
 
-PIC 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_2418.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div>  
 
-final picture of cycle with things 
 
