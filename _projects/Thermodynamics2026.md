@@ -73,8 +73,9 @@ We will now compare these same values in terms of percentage increase/decrease.
 In conclusion, here is the final state table for R-1234yf:
 
 <div style="text-align: center;">
-  <img src="/Portfolio/assets/images/IMG_2418.jpeg"
+  <img src="/Portfolio/assets/images/IMG_2418.png"
        style="width: 100%; height: auto; object-fit: contain;">
 </div>  
 
+And finally, the R-1234yf cycle diagram:
 
