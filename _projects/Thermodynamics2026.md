@@ -13,38 +13,67 @@ For this project, I was tasked with creating an air-conditioning system for a ca
 
 The baseline R-134a refrigerant with know states is filled in below:
 
-**PICTURE of cycle 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1108.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
 
 For this project, we have the design requirements listed below:
 
-** table 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1108.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
+FIX
 
 To begin, we determine the R-1234yf operating pressures. To find these values we used the R-1234yf saturated-temperature table.
 
-** part a picture 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1104.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
+
 
 Then, we determined the 4 thermodynamic states. To do this, we found the enthalpy (h) at each state. Finding the h at each state 
 
 
-** part b picture 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1106.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
+
 
 Then, we calculated the R-134yf system performance. To do this, we must find the refrigeration effect, required refrigerant mass flow rate, Compressor power, Cooling COP, Condenser heat-rejection rate, and compressor inlet volumetric flow rate. 
 
-** part c picture 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1107.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
+
 
 Finally, we will compare the R-1234yf results with the R-134a baseline. First, let's take a look at the difference in values of quantity. 
 
-** quanityt chart picture 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1112.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
 
 
 We will now compare these same values in terms of percentage increase/decrease.
 
-**par d pictues 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1109.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
 
+<div style="text-align: center;">
+  <img src="/Portfolio/assets/images/IMG_1111.jpeg"
+       style="width: 100%; height: auto; object-fit: contain;">
+</div> 
 
+In conclusion, here is the final state table for R-1234yf:
 
-
-final table of R-1234yf state conditions. 
+PIC 
 
 final picture of cycle with things 
 
