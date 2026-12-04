@@ -42,7 +42,7 @@ Then, we determined the 4 thermodynamic states. To do this, we found the enthalp
 </div> 
 
 
-Then, we calculated the R-134yf system performance. To do this, we must find the refrigeration effect, required refrigerant mass flow rate, Compressor power, Cooling COP, Condenser heat-rejection rate, and compressor inlet volumetric flow rate. 
+Then, we calculated the R-1234yf system performance. To do this, we must find the refrigeration effect, required refrigerant mass flow rate, Compressor power, Cooling COP, Condenser heat-rejection rate, and compressor inlet volumetric flow rate. 
 
 <div style="text-align: center;">
   <img src="/Portfolio/assets/images/IMG_3392.png"
